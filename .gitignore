@@ -1,0 +1,19 @@
+# Runtime data
+data-test-*/
+
+# Backups
+*.bak
+*.broken.bak
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+/tmp/ytmusic-*
